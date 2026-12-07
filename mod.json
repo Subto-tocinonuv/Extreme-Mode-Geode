@@ -1,0 +1,19 @@
+{
+    "geode": "6.1.0",
+    "gd": {
+        "win": "2.2091"
+    },
+    "id": "nadirbublux.extrememode",
+    "name": "Extreme Mode",
+    "version": "1.0.0-alpha.1",
+    "developer": "NadirBublux",
+    "description": "Extreme Mode - Alpha",
+    "dependencies": {
+        "geode.node-ids": ">=v1.23.3"
+    },
+    "resources": {
+        "files": [
+            "resources/levels/*.txt"
+        ]
+    }
+}
